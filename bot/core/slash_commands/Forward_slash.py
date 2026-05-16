@@ -122,14 +122,12 @@ class Forward_slash(commands.Cog):
         # Resolve source channel
         source_channel = await self.resolve_channel(source)
         if not source_channel:
-            embed = discord.Embed(title=t('fwd_error_title', guild_id=guild_id), description=t('fwd_dest_not_found', guild_id=guild_id), color=discord.Color.red())
-            embed.description = "Source channel not found." # Temp English string, can be translated later if needed
+            embed = discord.Embed(title=t('fwd_error_title', guild_id=guild_id), description=t('fwd_source_not_found', guild_id=guild_id), color=discord.Color.red())
             embed.set_footer(text=get_current_version(self.client, guild_id=guild_id))
             return await interaction.followup.send(embed=embed, ephemeral=True)
 
         if not isinstance(source_channel, discord.TextChannel):
-            embed = discord.Embed(title=t('fwd_error_title', guild_id=guild_id), description=t('fwd_dest_not_text', guild_id=guild_id), color=discord.Color.red())
-            embed.description = "Source is not a text channel."
+            embed = discord.Embed(title=t('fwd_error_title', guild_id=guild_id), description=t('fwd_source_not_text', guild_id=guild_id), color=discord.Color.red())
             embed.set_footer(text=get_current_version(self.client, guild_id=guild_id))
             return await interaction.followup.send(embed=embed, ephemeral=True)
 
@@ -310,7 +308,7 @@ class Forward_slash(commands.Cog):
         if skipped_bot > 0:
             summary_embed.add_field(name=t('fwd_complete_skipped_bot', guild_id=guild_id), value=str(skipped_bot), inline=True)
         if skipped_system > 0:
-            summary_embed.add_field(name="System messages skipped", value=str(skipped_system), inline=True)
+            summary_embed.add_field(name=t('fwd_complete_skipped_system', guild_id=guild_id), value=str(skipped_system), inline=True)
         if skipped_attachments > 0:
             summary_embed.add_field(name="", value=t('fwd_attachment_skipped', count=skipped_attachments, guild_id=guild_id), inline=False)
         if last_msg_id:
