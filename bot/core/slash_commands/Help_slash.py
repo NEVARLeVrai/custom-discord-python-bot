@@ -139,6 +139,8 @@ class Help_slash(commands.Cog):
         embed3.add_field(name="hilaire", value=t('help_hilaire_desc', guild_id=guild_id))
         embed3.add_field(name="deldms", value=t('help_deldms_desc', guild_id=guild_id))
         embed3.add_field(name="leave", value=t('help_leave_desc', guild_id=guild_id))
+        embed3.add_field(name="copychannel", value=t('help_copychannel_desc', guild_id=guild_id))
+        embed3.add_field(name="forwardmsg", value=t('help_forwardmsg_desc', guild_id=guild_id))
         embed3.add_field(name=t('help_auto_conv_title', guild_id=guild_id), value=t('help_auto_conv_val', guild_id=guild_id), inline=False)
         embeds.append(embed3)
         files.append(None)

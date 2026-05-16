@@ -1,7 +1,12 @@
 {
   "_comment": "VERSIONING RULES: Bot V.DDMM.HOTFIX[TYPE]-YY | TYPE: a (Alpha) > b (Beta) > s (Stable). HOTFIX: 1.0.0 or more progressive.",
-  "current_version": "Bot V.2603.1s-26",
+  "current_version": "Bot V.1605s-26",
   "history": [
+    {
+      "version": "Bot V.1605s-26",
+      "date": "16/05/2026",
+      "logs": "Feature: Channel Copy & Message Forward (Stabilized). Upgraded /copychannel and /forwardmsg to exclusively use high-fidelity Webhooks, eliminating native forward deadlocks and removing the ugly 'Transféré' tag. Allowed raw channel IDs for the source parameter enabling seamless cross-server cloning. Added strict rate-limiting (1.2s delay) and fixed an async race condition overwriting final embeds."
+    },
     {
       "version": "Bot V.2603.1s-26",
       "date": "26/03/2026",

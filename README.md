@@ -85,6 +85,24 @@ A complete **Discord bot** with numerous features, developed in **Python** using
 - **`/deldms`** – Delete all bot DMs _(admin only)_
 - **`/tts [language] [volume] [text]`** – Make the bot speak (e.g. `/tts en 3.0 Hello`)
 
+---
+
+### 📋 Channel Copy & Forward
+
+Copy entire channel histories or forward specific messages — same server or cross-server.
+
+- **`/copychannel [source] [destination] [after_message]`** – Copy all messages from a channel to another _(admin only)_
+- **`/forwardmsg [message_id] [channel] [source_channel]`** – Forward a specific message _(admin only)_
+
+**Features:**
+
+- **Full-Fidelity Webhooks** – Exclusively uses Webhooks to perfectly clone the original author's name and avatar without ugly "Forwarded" tags
+- **True Cross-Server Support** – Provide a raw channel ID for both `source` and `destination` to seamlessly clone channels between different servers
+- **Resume Capability** – If interrupted, use the `after_message` parameter with the last copied message ID to resume
+- **Smart Rate Limiting** – Built-in anti-spam delays to prevent API deadlocks and Discord 429 bans
+- **Real-Time Progress** – Live progress embed with ETA that auto-cleans system messages
+- **Attachment Safety** – Automatically skips files exceeding Discord's 25 MB upload limit
+
 ### 🕒 Reminders & Timezone
 
 Personal reminder system with timezone awareness.
